@@ -1,0 +1,18 @@
+H1 · Representation
+  Exact deep nets use 6k+1 parameters (61 at k = 10); exact shallow nets use 3·2^k+1 (3,073 at k = 10).
+  With the exact deep budget (2k = 14 units) at k = 7, any shallow net has nMSE ≥ 0.781 (Corollary 1); the uniform-kink fit reaches 1.003.
+
+H2 · Trainability gap
+  Deep (width 8) succeeds in ≥ 50% of seeds up to k = 3; shallow with the same budget up to k = 3.
+  At k = 4: deep success 5% (95% CI 1%–24%), median nMSE 0.348, although an exact solution exists in the architecture.
+  Median nMSE deep vs. shallow (same budget) at k = 4: 0.348 vs. 0.239.
+
+H3 · Mechanism
+  Proposition 1 held for all 700 trained networks (0 + 0 violations of the two bounds).
+  Failed deep runs certified by too few pieces: 50%; by uncovered teeth: 95%.
+  Uncovered teeth explain a median 70% of the error of failed runs.
+  Median regions of width-8 deep nets at k = 4: 25 at initialization, 32 after training, 16 pieces in g_4.
+
+H4 · Interventions
+  Largest reliably learned k by width:  w=2: 1, w=4: 1, w=8: 3, w=16: 4
+  Largest reliably learned k by noise σ around the exact solution:  σ=0.0: 7, σ=0.01: 5, σ=0.03: 4, σ=0.1: 2, σ=0.3: 1, σ=1.0: 0

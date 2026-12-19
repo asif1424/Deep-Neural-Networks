@@ -1,0 +1,17 @@
+init,epoch,val_acc
+zeros,1,0.1107
+zeros,2,0.103
+zeros,3,0.1107
+zeros,4,0.1107
+small_random,1,0.1107
+small_random,2,0.103
+small_random,3,0.1107
+small_random,4,0.1107
+xavier,1,0.8906
+xavier,2,0.9066
+xavier,3,0.9489
+xavier,4,0.9528
+he,1,0.93
+he,2,0.943
+he,3,0.9529
+he,4,0.9552

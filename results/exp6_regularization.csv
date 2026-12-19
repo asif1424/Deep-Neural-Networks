@@ -1,0 +1,6 @@
+method,train_acc,test_acc,test_std,gap
+None,1.0,0.9094,0.0018,0.0906
+Weight decay,1.0,0.9092,0.0020,0.0908
+Dropout,1.0,0.9021,0.0045,0.0979
+Early stopping,1.0,0.9092,0.0023,0.0908
+Weight decay+Dropout,1.0,0.9146,0.0015,0.0854

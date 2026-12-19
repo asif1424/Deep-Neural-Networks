@@ -1,0 +1,9 @@
+activation,task,max_rel_error,passed
+ReLU,classification,1.94e-09,True
+ReLU,regression,6.38e-10,True
+LeakyReLU,classification,1.33e-09,True
+LeakyReLU,regression,8.00e-10,True
+Sigmoid,classification,1.04e-08,True
+Sigmoid,regression,5.49e-09,True
+Tanh,classification,1.45e-09,True
+Tanh,regression,7.52e-10,True

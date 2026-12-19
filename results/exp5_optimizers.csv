@@ -1,0 +1,4 @@
+optimizer,mean,std,lr
+Adam,0.8806,0.0049,0.001
+SGD,0.8657,0.0103,0.100
+SGD+Momentum,0.8724,0.0055,0.030

@@ -1,0 +1,6 @@
+Proposition 1 checked on 700 trained networks: 0 violations of the piece bound, 0 of the coverage bound.
+Failed deep runs (k ≥ 2): 379
+  certified by the piece bound:    50.4%
+  certified by the coverage bound: 95.0%
+  median share of the error explained by uncovered teeth: 70.0%
+Successful deep runs (k ≥ 2): 101; with every tooth covered: 100.0%

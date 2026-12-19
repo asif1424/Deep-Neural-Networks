@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Deep Neural Networks from Scratch, and When Gradient Descent Finds Deep Solutions"
+authors:
+  - family-names: Rahaman
+    given-names: Asifur
+    orcid: "https://orcid.org/0009-0005-0653-7970"
+repository-code: "https://github.com/asif1424/Deep-Neural-Networks"
+license: MIT
+date-released: 2026-12-19
+keywords:
+  - deep learning
+  - neural networks
+  - depth separation
+  - learning theory
+  - ReLU networks
