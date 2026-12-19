@@ -182,7 +182,7 @@ From k = 4 on, gradient descent fails although the width-8 architecture contains
 
 ![Mechanism](figures/r5_mechanism.png)
 
-*Right panel:* a few dashed lines of successful runs briefly jump to 0.25 while their error stays near 0. Proposition 1 rules this out for the true coverage, so these are grid artefacts of the coarser grid used during training (a breakpoint missed when one ReLU switches off and on within a single grid cell). The certificates above use the final networks on the finer grid.
+*Right panel:* a few dashed lines of successful runs briefly jump to 0.25 while their error stays near 0. Proposition 1 rules this out for the true coverage, so these are artefacts of the coarser grid used during training, most likely a breakpoint missed when one ReLU switches off and on within a single grid cell. The certificates above use the final networks on the finer grid.
 
 ### R6 · Intervention 1: width
 
