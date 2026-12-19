@@ -182,6 +182,8 @@ From k = 4 on, gradient descent fails although the width-8 architecture contains
 
 ![Mechanism](figures/r5_mechanism.png)
 
+*Right panel:* a few dashed lines of successful runs briefly jump to 0.25 while their error stays near 0. Proposition 1 rules this out for the true coverage, so these are grid artefacts of the coarser grid used during training (a breakpoint missed when one ReLU switches off and on within a single grid cell). The certificates above use the final networks on the finer grid.
+
 ### R6 · Intervention 1: width
 
 | Width | k = 1 | k = 2 | k = 3 | k = 4 | k = 5 | k = 6 | k = 7 |
@@ -213,7 +215,7 @@ The basin of attraction of the efficient deep solution **shrinks rapidly with k*
 
 ### Limitations
 - **Scope:** one one-dimensional target family, Adam with a single learning rate and 16,000 steps, and k ≤ 7.
-- **Measurement:** activation regions are counted on a 2¹⁶+1-point grid. This can only weaken the certified bounds.
+- **Measurement:** breakpoints are detected from activation-pattern changes on a 2¹⁶+1-point grid. A ReLU that switches off and on within one grid cell is missed, which can overcount uncovered teeth. The final check found 0 violations of either bound across all 700 trained networks. The training-dynamics panel of R5 uses a coarser grid (2¹⁴+1) and shows a few such artefacts. Computing breakpoints exactly would remove this limitation.
 - **Novelty:** Proposition 1 is a short L² variant of Telgarsky's counting argument. The new elements are the coverage certificate and its empirical validation.
 - **Open questions:** whether these results extend to other compositional targets, higher input dimension and other optimizers, and *why* gradient descent leaves teeth uncovered.
 
